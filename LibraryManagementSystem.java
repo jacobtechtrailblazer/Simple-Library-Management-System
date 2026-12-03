@@ -4,14 +4,6 @@ import java.awt.event.*;
 
 // CSC 1102: Structured and Object-Oriented Programming Practical
 // Project: Library Management System
-// Group Name: ___Group 13
-/* Group Members: _Aratusinguza Jacob_26/U/03490/PS__2600703490
-                  _Ezati Mary Immaculate_26/U/03504/PS_2600703504 
-                  _Alinda Patience_26/U/03481/PSA_2600703481
-                  _Wasike Emmanuel_26/U/0318_2600700318 
-                  _Tebandeke Allan_26/U/03656/PS_2600703656 
-_________________*/
-// Group Leader: ________________________
 
 // Class 1: Represents one book in the library.
 class Book {
